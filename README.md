@@ -1,3 +1,12 @@
+> ### Support
+> **If this project helps you, a small donation would mean a lot: I'd like to buy a plane ticket to spend New Year's with my family. Thank you! 🙂**
+>
+> **PayPal:** [☕ $5](https://paypal.me/EdenEko/5USD) · [$10](https://paypal.me/EdenEko/10USD) · [$15](https://paypal.me/EdenEko/15USD) · [$20](https://paypal.me/EdenEko/20USD) · [any amount](https://paypal.me/EdenEko)
+>
+> **USDT (TRC20 / Tron): `TNgv4mS487ehi96rg5TF5Lgij9fbtASXMM`**
+>
+> **Send USDT on the TRC20 (Tron) network only; funds sent on another network can be lost.**
+
 # MangoWC Auto Display Layout
 
 A simple, dynamic Python script for the **Mango Wayland Compositor (MangoWC)** (MangoWC) that automatically calculates and applies X-coordinates for connected monitors. It prevents mouse pointer clipping by ensuring monitors are laid out seamlessly back-to-back, taking into account their respective resolutions and `scale` values.
